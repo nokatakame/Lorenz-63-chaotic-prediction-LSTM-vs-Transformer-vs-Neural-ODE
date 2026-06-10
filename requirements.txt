@@ -1,0 +1,9 @@
+numpy
+scipy
+torch
+matplotlib
+scikit-learn
+wandb
+torchdiffeq
+jupyter
+ipykernel
